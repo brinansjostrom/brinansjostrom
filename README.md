@@ -13,11 +13,12 @@ A compiler that is currently a work in progress. It aims to compile an TI-84 Bas
 - C
 - x86-64 Assembly
 - Python
-- Aruduino
-- ESP32
+- Cortex M0 Chip
+- STM32
 
 ## What I'm learning
 
 - Embedded systems
 - Compiler design
 - Writing and testing software in C/Assembly
+- Linux Kernel Design
